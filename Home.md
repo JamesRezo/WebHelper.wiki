@@ -15,8 +15,8 @@ WebProject Object should detect the kind of project.
 
 Then, the target url gives almost 3 important informations:
 
-* the **host**,
-* the **location**,
-* the **port**.
+* the **host**, the string between `https?://` and the first `/`,
+* the **location**, the string after the fist `/`
+* the **port**, the string after an optional `:`.
 
 WebHelper should get an url as a parameter for an ad hoc command and suggest the directives to generate vhost and alias configuration, regarding the web server targeted.
