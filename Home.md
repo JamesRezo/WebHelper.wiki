@@ -4,10 +4,10 @@ Notes about properties for project data management:
 
 First, a PHP project has a set of directories designed for a read-only web exposition or to write files for configuration, cache or upload needs.
 
-Let's call those directories 'web-dir' and 'writeable-dir'. For example, in a Symfony project:
+Let's call those directories `web-dir` and `writeable-dir`. For example, in a Symfony project:
 
-* **web-dir** is ''./web'',
-* **writeable-dir** is ''./var'', or ''./app/cache'' and ''./app/logs'' depending on the version.
+* **web-dir** is `./web`,
+* **writeable-dir** is `./var`, or `./app/cache` and `./app/logs` depending on the version.
 
 So, the kind of project (e.g. Symfony, Zend, Laravel, Drupal, Worpress, etc.) may help to automatically suggest these properties.
 
