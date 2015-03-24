@@ -22,6 +22,12 @@ A shell command like `cat SERVER_CONFIG_FILE | sed -e '/^$/d' -e '/^#/d' > serve
 
 A shell command like  `egrep 'Include' server.conf | sed 's/\s*Include \(.*\)/\1/'` gives a list of file and directory patterns to look at. But it doesn't care of `<IfDefine>`, `<IfModule>` directive, so ...
 
+# Nginx
+
+## Commands
+
+`nginx` is the controller to get informations about version and configuration.
+
 # Others
 Soon ...
 
