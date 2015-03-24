@@ -18,9 +18,9 @@ On Windows(tm), with [Wampserver](http://www.wampserver.com/), HTTPD_ROOT is /ap
 
 ### Configuration files architecture
 
-A shell command like `cat SERVER_CONFIG_FILE | sed -e '/^$/d' -e '/^#/d' > server.conf` gives all the active lines
+A shell command like `cat SERVER_CONFIG_FILE | sed -e '/^$/d' -e '/^\s*#/d' > server.conf` gives all the active lines
 
-A shell command like  `egrep 'Include' server.conf | sed 's/\s*Include \(.*\)/\1/'` gives a list of file and directory patterns to look at. But it doesn't care of `<IfDefine>`, `<IfModule>` directive, so ...
+A shell command like  `egrep 'Include' server.conf | sed 's/\s*Include \(.*\)/\1/'` gives a list of file and directory patterns to look at. But it doesn't care of `<IfDefine>`, `<IfModule>` directives, so ...
 
 # Nginx
 
@@ -31,6 +31,8 @@ A shell command like  `egrep 'Include' server.conf | sed 's/\s*Include \(.*\)/\1
 * `nginx -v` gives the version, like `nginx version: nginx/1.6.2`,
 * `nginx -V` gives then version and conf-path settings to find the root configuration file, like `--conf-path=conf/nginx.conf`
 * `nginx -t` checks the syntax.
+
+A shell command like `cat conf-path | sed -e '/^$/d' -e '/^\s*#/d' > server.conf` gives all the active lines
 
 # Others
 Soon ...
