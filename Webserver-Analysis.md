@@ -4,7 +4,7 @@
 
 `httpd` (`apachectl` on Debian distribution) is the controller to get informations about version and configuration.
 
-* `httpd -v` gives the version,
+* `httpd -v` gives the version, like `Server version: Apache/2.4.9 (Win64)`,
 * `httpd -V` gives the version, MPM to guess Prefork or whatever, HTTPD_ROOT and SERVER_CONFIG_FILE settings to find the root configuration file,
 * `httpd -S` gives the existing virtual hosts,
 * `httpd -M` gives the modules (to check php5, and useful modules),
@@ -27,6 +27,10 @@ A shell command like  `egrep 'Include' server.conf | sed 's/\s*Include \(.*\)/\1
 ## Commands
 
 `nginx` is the controller to get informations about version and configuration.
+
+* `nginx -v` gives the version, like `nginx version: nginx/1.6.2`,
+* `nginx -V` gives then version and conf-path settings to find the root configuration file, like `--conf-path=conf/nginx.conf`
+* `nginx -t` checks the syntax.
 
 # Others
 Soon ...
