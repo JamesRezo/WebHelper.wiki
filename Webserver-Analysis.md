@@ -34,6 +34,8 @@ A shell command like  `egrep 'Include' server.conf | sed 's/\s*Include \(.*\)/\1
 
 A shell command like `cat conf-path | sed -e '/^$/d' -e '/^\s*#/d' > server.conf` gives all the active lines
 
+A shell command like  `egrep 'include' server.conf | sed 's/\s*include\s+\(.*\)/\1/'` gives a list of file and directory patterns to look at.
+
 # Others
 Soon ...
 
