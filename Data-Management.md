@@ -15,6 +15,6 @@ Then, the target url gives almost 3 important informations:
 
 * the **host**, the string between `https?://` and the first `/`,
 * the **location**, the string after the fist `/`
-* the **port**, the string after an optional `:`.
+* the **port**, the string after an optional `:`. Defaults to 80 if the scheme is `http`, 443 if `https`
 
 WebHelper should get an url as a parameter for an ad hoc command and suggest the directives to generate vhost and alias configuration, regarding the web server targeted.
